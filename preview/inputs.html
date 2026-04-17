@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_preview.css">
+<style>
+  .input-group { display:flex; flex-direction:column; gap:6px; }
+  .input-group label { font-family: var(--font-ui); font-weight:500; font-size:13px; color:var(--fg2); }
+  .input {
+    font-family: var(--font-body);
+    font-size: 15px;
+    padding: 11px 14px;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    color: var(--fg1);
+    transition: border-color var(--dur-fast);
+    width: 100%;
+  }
+  .input:focus { outline: 2px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
+  .input::placeholder { color: var(--fg4); font-style:italic; }
+  .input.filled { border-color: var(--accent); }
+  .checkbox-row { display:flex; align-items:center; gap:10px; }
+  .checkbox-row input[type=checkbox] { width:18px;height:18px; accent-color: var(--accent); }
+</style>
+</head>
+<body style="padding:22px">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+    <div class="input-group">
+      <label>Full name</label>
+      <input class="input" value="Eleanor Whitfield">
+    </div>
+    <div class="input-group">
+      <label>Email</label>
+      <input class="input" type="email" placeholder="you@example.com">
+    </div>
+    <div class="input-group" style="grid-column:1 / -1">
+      <label>Personalised message</label>
+      <input class="input filled" value="Happy birthday, Mum — thought you'd love these x">
+    </div>
+  </div>
+  <div class="checkbox-row" style="margin-top:14px">
+    <input type="checkbox" id="cb" checked>
+    <label for="cb" style="font-family:var(--font-body);font-size:14px;color:var(--fg2)">I'd like free hand delivery in Liverpool</label>
+  </div>
+</body></html>

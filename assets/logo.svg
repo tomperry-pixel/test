@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 80" fill="none">
+  
+  <g transform="translate(8, 14)">
+    <path d="M4 18 L52 18 L48 50 L8 50 Z" stroke="#2B2118" stroke-width="2" fill="#F5EEE1"></path>
+    <path d="M12 24 L44 24 M12 32 L44 32 M12 40 L44 40" stroke="#2B2118" stroke-width="1.2" opacity="0.5"></path>
+    <path d="M20 20 L20 48 M28 20 L28 48 M36 20 L36 48" stroke="#2B2118" stroke-width="1.2" opacity="0.5"></path>
+    <path d="M22 12 C22 8 18 6 18 10 C18 14 22 16 28 18 C34 16 38 14 38 10 C38 6 34 8 34 12" stroke="#C55A35" stroke-width="2" fill="#E4A382" stroke-linejoin="round"></path>
+    <circle cx="28" cy="13" r="2" fill="#9C4A2A"></circle>
+  </g>
+  
+  <text x="76" y="44" font-family="Cormorant Garamond, Georgia, serif" font-size="30" font-weight="500" fill="#2B2118" letter-spacing="-0.01em">Hamper &amp; Hatch</text>
+  <text x="76" y="62" font-family="Work Sans, sans-serif" font-size="9" font-weight="500" fill="#7A6A58" letter-spacing="0.18em">BUILD · WRAP · DELIVER</text>
+</svg>

@@ -1,0 +1,226 @@
+/* ============================================================
+   HAMPER & HATCH — Core Tokens
+   Colors, typography, spacing, radii, shadows.
+   ============================================================ */
+
+/* ---------- Fonts ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Work+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* ====== COLOR — BASE PALETTE ======
+     Warm pantry neutrals + accent colors inspired by jars, wax seals, and linen.
+  */
+
+  /* Cream / paper — background layers (lightest → darker) */
+  --cream-50:  #FBF7F0;   /* page bg */
+  --cream-100: #F5EEE1;   /* surface */
+  --cream-200: #EADFC8;   /* elevated / card outline */
+  --cream-300: #D9C9A8;   /* muted edge */
+
+  /* Ink — text + dark surfaces */
+  --ink-900: #2B2118;     /* primary text (warm near-black) */
+  --ink-700: #4A3A2B;     /* body text */
+  --ink-500: #7A6A58;     /* muted text, icons */
+  --ink-300: #A89883;     /* placeholder, disabled */
+
+  /* Terracotta — primary accent (wax seal, ribbon) */
+  --terracotta-700: #9C4A2A;
+  --terracotta-500: #C55A35;   /* primary brand accent */
+  --terracotta-300: #E4A382;
+  --terracotta-100: #F7E4D6;
+
+  /* Forest — secondary accent (herbs, bottles) */
+  --forest-700:  #2C4A34;
+  --forest-500:  #4A6B4E;
+  --forest-300:  #8AA68C;
+  --forest-100:  #DDE7DD;
+
+  /* Honey — tertiary highlight */
+  --honey-500: #C89B45;
+  --honey-300: #E8C888;
+  --honey-100: #F6EAD1;
+
+  /* Semantic */
+  --success: #4A6B4E;
+  --warning: #C89B45;
+  --danger:  #9C4A2A;
+
+  /* ====== COLOR — SEMANTIC ROLES ====== */
+  --bg:            var(--cream-50);
+  --bg-elevated:   #FFFDF8;
+  --surface:       var(--cream-100);
+  --surface-alt:   var(--cream-200);
+
+  --fg1:           var(--ink-900);   /* primary headings */
+  --fg2:           var(--ink-700);   /* body */
+  --fg3:           var(--ink-500);   /* muted */
+  --fg4:           var(--ink-300);   /* disabled / placeholder */
+
+  --accent:        var(--terracotta-500);
+  --accent-hover:  var(--terracotta-700);
+  --accent-soft:   var(--terracotta-100);
+
+  --secondary:     var(--forest-500);
+  --secondary-soft:var(--forest-100);
+
+  --border:        var(--cream-200);
+  --border-strong: var(--cream-300);
+  --divider:       rgba(74, 58, 43, 0.12);
+
+  /* ====== TYPOGRAPHY ====== */
+  --font-display:  'Cormorant Garamond', 'Georgia', serif;
+  --font-body:     'Lora', 'Georgia', serif;
+  --font-ui:       'Work Sans', 'Helvetica Neue', system-ui, sans-serif;
+  --font-mono:     'SF Mono', 'Consolas', monospace;
+
+  /* Type scale — based on 1.25 modular scale, rooted at 16px */
+  --text-xs:   0.75rem;   /* 12 — small labels */
+  --text-sm:   0.875rem;  /* 14 — meta */
+  --text-base: 1rem;      /* 16 — body */
+  --text-md:   1.125rem;  /* 18 — emphasized body */
+  --text-lg:   1.375rem;  /* 22 — subhead */
+  --text-xl:   1.75rem;   /* 28 — h3 */
+  --text-2xl:  2.25rem;   /* 36 — h2 */
+  --text-3xl:  3rem;      /* 48 — h1 */
+  --text-4xl:  4rem;      /* 64 — display */
+
+  --leading-tight:  1.15;
+  --leading-snug:   1.3;
+  --leading-normal: 1.55;
+  --leading-loose:  1.7;
+
+  --tracking-tight: -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.08em;
+  --tracking-wider: 0.14em;  /* for all-caps eyebrow labels */
+
+  /* ====== SPACING (4px base) ====== */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ====== RADII ====== */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* ====== SHADOWS (warm, soft — like light through parchment) ====== */
+  --shadow-xs: 0 1px 2px rgba(74, 58, 43, 0.06);
+  --shadow-sm: 0 2px 6px rgba(74, 58, 43, 0.08);
+  --shadow-md: 0 6px 16px rgba(74, 58, 43, 0.10);
+  --shadow-lg: 0 16px 40px rgba(74, 58, 43, 0.14);
+  --shadow-inset: inset 0 1px 2px rgba(74, 58, 43, 0.08);
+
+  /* ====== MOTION ====== */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 150ms;
+  --dur-med: 280ms;
+  --dur-slow: 500ms;
+}
+
+/* ============================================================
+   SEMANTIC TYPE CLASSES
+   ============================================================ */
+
+.h-display {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--text-4xl);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg1);
+}
+
+.h1 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--text-3xl);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg1);
+}
+
+.h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--text-2xl);
+  line-height: var(--leading-snug);
+  color: var(--fg1);
+}
+
+.h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--text-xl);
+  line-height: var(--leading-snug);
+  color: var(--fg1);
+}
+
+.eyebrow {
+  font-family: var(--font-ui);
+  font-weight: 500;
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--fg3);
+}
+
+.p {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--fg2);
+}
+
+.p-lg {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--text-md);
+  line-height: var(--leading-normal);
+  color: var(--fg2);
+}
+
+.label {
+  font-family: var(--font-ui);
+  font-weight: 500;
+  font-size: var(--text-sm);
+  color: var(--fg2);
+}
+
+.meta {
+  font-family: var(--font-ui);
+  font-weight: 400;
+  font-size: var(--text-sm);
+  color: var(--fg3);
+}
+
+.price {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--text-md);
+  color: var(--fg1);
+  font-feature-settings: 'lnum' 1;
+}
+
+.quote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: var(--text-lg);
+  line-height: var(--leading-snug);
+  color: var(--fg1);
+}
